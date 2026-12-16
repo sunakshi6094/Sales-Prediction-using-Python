@@ -1,0 +1,63 @@
+PROJECT: Data Analysis and Visualization of Sales Data Using Python
+
+1. PROJECT OVERVIEW
+
+This project focuses on analyzing a Sample Superstore sales dataset using Python. The main objective is to understand sales and profit performance across different product categories, regions, customer segments, and shipping modes.
+
+The project uses Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn to clean, analyze, and visualize the data.
+
+2. DATASET INFORMATION
+
+Dataset Name: Sample Superstore
+Original Records: 9993
+Columns: 13
+Duplicate Records Found: 17
+Duplicate Records Removed: 17
+Final Cleaned Records: 9976
+Missing Values: 0
+
+3. OVERALL BUSINESS SUMMARY
+
+Total Sales: 2295952.43
+Total Profit: 286168.47
+Total Quantity Sold: 37818
+Average Discount: 0.16
+4. DATA ANALYSIS FINDINGS
+
+A. Sales by Category
+Technology generated the highest sales, followed by Furniture and Office Supplies.
+
+B. Profit by Category
+Technology generated the highest profit of 145454.95.
+Office Supplies generated 122291.71.
+Furniture generated the lowest profit of 18421.81.
+
+C. Sales by Region
+West recorded the highest sales of 725012.48.
+East recorded 678435.20.
+Central recorded 500782.85.
+South recorded the lowest sales of 391721.91.
+
+D. Sales by Sub-Category
+Phones recorded the highest sales of 330007.05.
+Chairs ranked second with 327777.76.
+Fasteners recorded the lowest sales of 3024.28.
+
+E. Sales by Customer Segment
+Consumer contributed the highest sales.
+Corporate ranked second.
+Home Office contributed the lowest sales.
+
+F. Sales by Ship Mode
+Standard Class recorded the highest sales.
+Second Class ranked second.
+Same Day recorded the lowest sales.
+5. PROJECT CONCLUSION
+
+The analysis helped identify important patterns in sales and profit performance.
+
+Technology was the leading category in both sales and profit. The West region recorded the highest sales, while the Consumer segment contributed the largest share of sales.
+
+Phones and Chairs were the top-performing sub-categories by sales. Standard Class was the most commonly contributing shipping mode in terms of sales.
+
+This project demonstrates how Python and data visualization libraries can be used to analyze business data and generate meaningful insights for better decision-making.
